@@ -1,0 +1,6 @@
+{
+  "figures": [
+    {"id": "signups", "csv": "metrics.csv", "key_column": "metric", "key": "trial_signups", "value_column": "value"},
+    {"id": "margin", "csv": "metrics.csv", "key_column": "metric", "key": "gross_margin", "value_column": "value", "display": "percent", "tolerance": "0.05"}
+  ]
+}
