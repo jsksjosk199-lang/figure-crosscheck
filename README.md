@@ -20,6 +20,11 @@ Copy `skills/figure-crosscheck/` into your client's skills directory. Provide th
 
 Checks run offline with Python's standard library. Scope is limited to marked figures, exact local source rows, and numeric agreement. Exit 0 means all mapped figures passed, 1 means an assertion failed, and 2 means the inputs could not be loaded.
 
+## Related checks
+
+- [Artifact Acceptance](https://github.com/jsksjosk199-lang/artifact-acceptance) — Check that your report and source files arrive together and verify their bytes against a trusted receipt.
+- [Source Trace](https://github.com/jsksjosk199-lang/source-trace) — Check whether claims and quotations still match their frozen text sources.
+
 ```shell
 python -m unittest discover -s tests -v
 ```
